@@ -1,0 +1,6 @@
+{
+  "name": "PrintLog",
+  "description": "Aplicación PWA mobile-first para gestionar trabajos, clientes, códigos de tinta y fotos en un taller de serigrafía y DTF con almacenamiento 100% local.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": []
+}

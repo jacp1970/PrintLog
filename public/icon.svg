@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#111315"/>
+  <!-- Industrial registration crosshair frame -->
+  <rect x="88" y="88" width="336" height="336" rx="28" stroke="#27272A" stroke-width="14"/>
+  <!-- Screen-printing squeegee & ink pass mark -->
+  <path d="M136 172H376V224H136V172Z" fill="#EA580C"/>
+  <path d="M136 248H376L348 312H164L136 248Z" fill="#FAFAFA"/>
+  <!-- Registration target lines -->
+  <rect x="246" y="112" width="20" height="44" rx="4" fill="#FAFAFA"/>
+  <rect x="246" y="344" width="20" height="56" rx="4" fill="#EA580C"/>
+  <rect x="196" y="362" width="120" height="20" rx="4" fill="#EA580C"/>
+</svg>
